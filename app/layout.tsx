@@ -3,7 +3,7 @@ import './globals.css';
 
 const SITE_URL = 'https://nexera-cd.vercel.app';
 const LOGO_URL =
-  'https://4ydwi7yoayrluee7.public.blob.vercel-storage.com/Nexera/1792945147233.jpg';
+  'https://4ydwi7yoayrluee7.public.blob.vercel-storage.com/Nexera/nexera%20logo.jpg';
 
 export const viewport: Viewport = {
   themeColor: '#00F076',

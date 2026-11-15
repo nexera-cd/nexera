@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 const LOGO_URL =
-  'https://4ydwi7yoayrluee7.public.blob.vercel-storage.com/Nexera/1792945147233.jpg';
+  'https://4ydwi7yoayrluee7.public.blob.vercel-storage.com/Nexera/nexera%20logo.jpg';
 
 export async function GET() {
   try {

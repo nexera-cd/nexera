@@ -53,7 +53,7 @@ export default function Navbar({
           <a href="#" className="flex items-center gap-3 group focus:outline-none">
             <div className="relative w-10 h-10 rounded-xl overflow-hidden shadow-md shadow-[#00F076]/20 transition-transform duration-300 group-hover:scale-105 shrink-0 border border-emerald-500/30 bg-black">
               <Image
-                src="https://4ydwi7yoayrluee7.public.blob.vercel-storage.com/Nexera/1792945147233.jpg"
+                src="https://4ydwi7yoayrluee7.public.blob.vercel-storage.com/Nexera/nexera%20logo.jpg"
                 alt="NEXERA Logo"
                 width={40}
                 height={40}
